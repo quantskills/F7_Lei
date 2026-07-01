@@ -119,7 +119,3 @@ python3 scripts/generate_factor_report.py
 ```bash
 python3 scripts/harness.py --root ..
 ```
-
-## 提交说明
-
-本文件夹已经包含报告、生产产物、开发代码、展示图和验收结果，可作为完整作业提交包使用。建议提交时保留整个 `F7_Lei_cross_section` 文件夹结构，不要只提交单个 HTML 或单个 CSV 文件。
