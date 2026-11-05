@@ -119,3 +119,10 @@ python3 scripts/generate_factor_report.py
 ```bash
 python3 scripts/harness.py --root ..
 ```
+
+## Pandadata compatibility
+
+[Pandadata 1.0.6 compatibility](references/pandadata-compatibility.md) — exact SDK baseline, validation scope, and shared guidance for all supported agent runtimes.
+
+
+Pandadata 兼容维护：[abgyjaguo](https://github.com/abgyjaguo)，保留原项目作者署名。
